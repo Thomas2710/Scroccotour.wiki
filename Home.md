@@ -1,12 +1,19 @@
 ## Informazioni generali
-Federico Giarrè, 209084, github: Jiarre\n
-Emanuele Civini, 209304, github: ciwines\n
-Thomas Trevisan, 209518, github: Thomas2710\n
+Federico Giarrè, 209084, github: Jiarre  
 
 
-Github repository(front-end): https://github.com/Thomas2710/Scroccotour_frontend.git\n
+Emanuele Civini, 209304, github: ciwines  
 
-Apiary.io: https://scroccotourbakcend.docs.apiary.io/# \n
+
+Thomas Trevisan, 209518, github: Thomas2710
+
+
+Github repository(front-end): https://github.com/Thomas2710/Scroccotour_frontend.git
+
+
+Apiary.io: https://scroccotourbakcend.docs.apiary.io/# 
+
+
 
 ##Struttura del progetto 
 Entrambe le repository contengono i file di node per avviare correttamente il programma, e una cartella src all’interno della quale sono presenti i file del programma stesso. 
