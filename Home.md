@@ -1,0 +1,16 @@
+## Informazioni generali
+Federico Giarrè, 209084, github: Jiarre
+Emanuele Civini, 209304, github: ciwines
+Thomas Trevisan, 209518, github: Thomas2710
+
+
+Github repository(front-end): https://github.com/Thomas2710/Scroccotour_frontend.git
+Apiary.io: https://scroccotourbakcend.docs.apiary.io/#
+
+##Struttura del progetto 
+Entrambe le repository contengono i file di node per avviare correttamente il programma, e una cartella src all’interno della quale sono presenti i file del programma stesso. 
+Per la repository di front-end, la cartella src contiene il router generale index.js, e una cartella public contenente le pagine html e gli script javascript da servire.
+Per quanto riguarda la repository di back-end, all’interno della cartella src oltre al router index.js, sono presenti due ulteriori cartelle models e routes, la prima utilizzata per definire i modelli di MongoDB, la seconda usata per implementare le API REST in maniera ordinata.
+
+Come strategia di branching, nel backend, abbiamo deciso di creare un branch per ogni divisione logica dell’applicazione. Di conseguenza, abbiamo raggruppato le user story per funzionalità, ad esempio tutte le user stories che coinvolgono l’autorizzazione e l’autenticazione all’applicazione sono state implementate in un unico branch auth. 
+Per quanto riguarda la repository di front-end, abbiamo deciso di tenere solo il branch main in quanto le pagine da servire non sarebbero state modificate da tanti utenti diversi. Inoltre adottare una strategia “un branch per user story” avrebbe generato tanti branch la cui funzione era modificare un singolo file HTML. In questo modo abbiamo potuto avere uno sviluppo più semplice e lineare che ci ha permesso di concentrarci maggiormente sul backend. Nel secondo sprint abbiamo deciso di adottare una strategia di branching simile al backend in quanto è prevista l’interazione di più sviluppatori sullo stesso file.
