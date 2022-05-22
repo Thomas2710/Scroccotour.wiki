@@ -42,5 +42,6 @@ Nel seguente spreadsheet sono presenti tutti i test cases effettuati per verific
 ### Sprint review
 
 ### Sprint backlog
+https://docs.google.com/spreadsheets/d/1pUMC-l5k7toYtjG52I4lgcDVXaf8va_WOqh5D3mSuxU/edit?usp=sharing
 
 ### Sprint retrospective
