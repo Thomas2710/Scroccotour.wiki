@@ -77,7 +77,7 @@ Nel visionare la demo, è venuta fuori come questione anche quella di aggiungere
 Oltre a questi punti, abbiamo ritenuto soddisfacente il quantitativo di story points risolti, molto prossimo a quello stabilito.
 
 ### Product backlog refinement
-Le uniche modifiche effettuate, ovvero l'aggiunta di alcune user stories descritte in precedenza, sono state decise durante il meeting di sprint planning. Al di fuori di questo non sono stati effettuati cambiamenti e per questo, da quel momento, il product backlog non ha subito cambiamenti. Riteniamo inoltre che le attuali user stories previste sono complete e permettono di sviluppare per intero Scroccotour per come è stato concepito fino alla prima release.
+Le uniche modifiche effettuate, ovvero l'aggiunta di alcune user stories descritte in precedenza, sono state decise durante il meeting di sprint planning. Al di fuori di questo non sono stati effettuati cambiamenti e per questo, da quel momento, il product backlog non ha subito cambiamenti. Riteniamo inoltre che le attuali user stories previste siano complete e permettano di sviluppare per intero Scroccotour per come è stato concepito fino alla prima release.
 
 ### Sprint retrospective
 Durante il meeting conclusivo dello sprint il team ha discusso punti di forza e criticità mostratesi durante questi 14 giorni. In particolare, siamo giunti alla conclusione che abbiamo avuto una buona precisione per quanto riguarda la stima dell’effort necessaria per svolgere ogni task. Possiamo dire questo perché siamo riusciti a completare la quasi totalità dei task previsti nei tempi previsti.
