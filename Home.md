@@ -38,16 +38,29 @@ Il team ha deciso di considerare una user story come Done quando le sue funziona
 ## Sprint #1
 
 ### Goal
-
+Il goal dello sprint è quello di avere un prodotto le cui funzioni di autenticazione siano complete e funzionanti, e che permetta di prenotare un tour. Di conseguenza, questo sprint incarna il corpo del progetto, implementandone le funzioni essenziali.
 ### Sprint planning
 
+### Sprint planning
+https://docs.google.com/spreadsheets/d/1pUMC-l5k7toYtjG52I4lgcDVXaf8va_WOqh5D3mSuxU/edit?usp=sharing
+Durante lo sprint planning, sono state decise le user story da implementare per la realizzazione dello sprint goal. 
+Per soddisfare lo sprint goal, abbiamo notato che le user stories si ramificavano in tre categorie principali:
+1. Autenticazione, comprensivo di
+        * Registrazione
+        * Login
+        * Logout
+2. Sviluppo pagina del profilo
+        
+
+Per soddisfare il requisito di implementazione dei metodi di autenticazione, le user story da implementare erano ovviamente quelle di registrazione, login e logout. Il resto dello sprint goal è stato tradotto nella decisione di implementare la user story di pubblicazione alloggio(in quanto senza alloggi resi a disposizione dagli utenti, non si potrebbe creare alcun tour), la user story di visualizzazione profilo(necessaria per poter creare un alloggio e legarlo ad un utente), le user stories riguardanti la creazione di un tour vera e propria(creazione tour, ricerca delle mete, scelta dell'alloggio per una meta, prenotazione tour). Infine, per rendere l'applicazione utilizzabile dagli utenti, è stato stabilito
 
 ### Test cases
 Nel seguente spreadsheet sono presenti tutti i test cases effettuati per verificare il funzionamento previsto dal backend: [test cases](https://docs.google.com/spreadsheets/d/13qqJC-oTpCPlzXFDo7bAp2kF0t6_qYxO3q6EH6gcWQs/edit?usp=sharing)
 
 ### Sprint review
 
-### Sprint backlog
-https://docs.google.com/spreadsheets/d/1pUMC-l5k7toYtjG52I4lgcDVXaf8va_WOqh5D3mSuxU/edit?usp=sharing
+
+### Product backlog refinement
+Nei meeting giornalieri che abbiamo tenuto, ci siamo accorti di aver tralasciato alcune user stories nel primo product backlog, o di averne descritte alcune in maniera poco precisa.
 
 ### Sprint retrospective
