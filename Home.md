@@ -33,6 +33,17 @@ Per quanto riguarda la repository di front-end, abbiamo deciso di tenere solo il
 https://docs.google.com/document/d/1nszHSoBXbSu4M1YmBur4U6yMPGcNlj2VhXSz8A38gc8/edit?usp=sharing
 
 ### Definizione di “Done”
+Nello sviluppo software, un esempio di DoD per una user story o funzionalità può corrispondere ad una sorta di checklist:
+
+ Test superato (corredato dalle specifiche)
+ Codice rivisto
+ Criteri di accettazione soddisfatti (segue dettaglio)
+ Test Funzionale superato
+ Requisiti non-funzionali soddisfatti (segue dettaglio)
+ Test di regressione OK
+ Accettazione del Product Owner
+
+
 Il team ha deciso di considerare una user story come Done quando le sue funzionalità sono completamente funzionanti, sono state testate e sono state integrate all’interno del relativo scopo. Ad esempio, la user story legata alla registrazione di un nuovo utente è stata considerata "Done" quando è stata caricata la versione funzionante del backend e del frontend  di questa feature sui rispettivi branch.
 
 ## Sprint #1
