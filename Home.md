@@ -38,7 +38,9 @@ Il team ha deciso di considerare una user story come Done quando le sue funziona
 ## Sprint #1
 
 ### Goal
-Il goal dello sprint è quello di avere un prodotto le cui funzioni di autenticazione siano complete e funzionanti, e che permetta di prenotare un tour. Di conseguenza, questo sprint incarna il corpo del progetto, implementandone le funzioni essenziali.
+Il goal dello sprint è di avere un applicazione che rispecchi le funzionalità essenziali di scrocctour: autenticazione, pubblicazione alloggio e creazione tour.
+Attraverso la nostra scelta a alla fine dello sprint avremo una versione di Scroccotour dove gli utenti potranno registrarsi, effettuare l’accesso, caricare uno dei propri alloggi da rendere disponibili, creare un tour, sia in manualmente che attraverso la funzione random tour, e scegliere gli alloggi per ogni meta scelta del tour. Gli utenti potranno anche visualizzare la lista dei propri alloggi caricati sulla piattaforma.
+
 
 ### Sprint planning
 [sprint backlog](https://docs.google.com/spreadsheets/d/1pUMC-l5k7toYtjG52I4lgcDVXaf8va_WOqh5D3mSuxU/edit?usp=sharing)
