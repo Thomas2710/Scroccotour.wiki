@@ -7,7 +7,7 @@ Emanuele Civini, 209304, github: ciwines
 
 Thomas Trevisan, 209518, github: Thomas2710
 
-###Project idea
+### Project idea
 
 Applicazione per gestire simultaneamente diverse prenotazioni, organizzate in un tour
 
