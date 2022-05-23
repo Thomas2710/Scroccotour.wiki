@@ -7,6 +7,10 @@ Emanuele Civini, 209304, github: ciwines
 
 Thomas Trevisan, 209518, github: Thomas2710
 
+###Project idea
+
+Applicazione per gestire simultaneamente diverse prenotazioni, organizzate in un tour
+
 
 Github repository(front-end): https://github.com/Thomas2710/Scroccotour_frontend.git
 
