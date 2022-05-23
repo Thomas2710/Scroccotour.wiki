@@ -62,8 +62,8 @@ Nel seguente spreadsheet sono presenti tutti i test cases effettuati per verific
 
 ### Sprint review
 Durante la retrospective dello sprint sono venute alla luce alcune difficoltà incontrate. 
-In particolare, vista la mole di lavoro nel poco tempo mancante alla release, abbiamo deciso per la prima versione di semplificare la pagina di creazione tour. In particolare, la scelta dell'alloggio sarà forzata appena scelta una meta, e non anche dopo aver inserito multiple mete consecutivamente. Anche l'idea di implementare le mappe da google maps è stata accantonata in questo sprint.
-Durante la demo, è venuta fuori come questione anche quella di aggiungere più bootstrap nella UI, ancora troppo minimal.
+Alcuni task non sono stati portati a termine, in particolare l'implementazione di un sistema di notifiche che informi gli host di prenotazioni avvenute. Inoltre l'idea di implementare le mappe da google maps è stata accantonata durante questo meeting. La pagina di creazione tour non si comporta come desiderato, lasciando problemi nella prenotazione relativi alle date delle varie tappe.
+Nel visionare la demo, è venuta fuori come questione anche quella di aggiungere più bootstrap nella UI, ancora troppo minimalista.
 Oltre a questi punti, abbiamo ritenuto soddisfacente il quantitativo di story points risolti, molto prossimo a quello stabilito.
 
 ### Product backlog refinement
@@ -71,4 +71,4 @@ Oltre alle sistemazioni attuate durante lo sprint planning, non abbiamo ritenuto
 
 ### Sprint retrospective
 Durante il meeting conclusivo dello sprint il team ha discusso punti di forza e criticità mostratesi durante questi 14 giorni. In particolare, siamo giunti alla conclusione che abbiamo avuto una buona precisione per quanto riguarda la stima dell’effort necessaria per svolgere ogni task. Possiamo dire questo perché siamo riusciti a completare la quasi totalità dei task previsti nei tempi previsti.
-Dall'altra parte, le principali difficoltà hanno riguardato il design delle API, in cui a volte(specialmente dove front-end e back-end di una story venivano svolti da persone diverse) esse non ritornavano tutti i dati necessari al front-end, oppure quest'ultimo ne richiedeva troppi. Questi disguidi sono stati risolti tutti nei meeting giornalieri,tuttavia solo una volta che si era perso del tempo per risolvere questi problemi. Per il prossimo sprint, abbiamo deciso di concordare in anticipo gli elementi tornati tramite API.
+Dall'altra parte, le principali difficoltà hanno riguardato il design delle API, in cui a volte(specialmente dove front-end e back-end di una story venivano svolti da persone diverse) i dati forniti e i dati richiesti differivano. Questi disguidi sono stati risolti tutti nei meeting giornalieri,tuttavia solo una volta che si era perso del tempo per risolvere questi problemi. Per il prossimo sprint, abbiamo deciso di concordare in anticipo gli elementi tornati tramite API. Nel prossimo sprint, è stato deciso di implementare la pagina di creazione tour in modo che forzi la scelta dell'alloggio per ogni meta, per risolvere un problema discusso nello sprint review.
