@@ -39,28 +39,36 @@ Il team ha deciso di considerare una user story come Done quando le sue funziona
 
 ### Goal
 Il goal dello sprint è quello di avere un prodotto le cui funzioni di autenticazione siano complete e funzionanti, e che permetta di prenotare un tour. Di conseguenza, questo sprint incarna il corpo del progetto, implementandone le funzioni essenziali.
-### Sprint planning
 
 ### Sprint planning
 https://docs.google.com/spreadsheets/d/1pUMC-l5k7toYtjG52I4lgcDVXaf8va_WOqh5D3mSuxU/edit?usp=sharing
 Durante lo sprint planning, sono state decise le user story da implementare per la realizzazione dello sprint goal. 
-Per soddisfare lo sprint goal, abbiamo notato che le user stories si ramificavano in tre categorie principali:
-1. Autenticazione, comprensivo di
-        * Registrazione
-        * Login
-        * Logout
-2. Sviluppo pagina del profilo
-        
+Durante la discussione, sono emerse ulteriori user stories necessarie per sviluppare l'applicazione, come la visualizzazione del profilo e la visualizzazione delle mete di cui si è host. Di conseguenza, dopo aver ottenuto l'approvazione del product owner, sono state aggiunte al product backlog.
 
-Per soddisfare il requisito di implementazione dei metodi di autenticazione, le user story da implementare erano ovviamente quelle di registrazione, login e logout. Il resto dello sprint goal è stato tradotto nella decisione di implementare la user story di pubblicazione alloggio(in quanto senza alloggi resi a disposizione dagli utenti, non si potrebbe creare alcun tour), la user story di visualizzazione profilo(necessaria per poter creare un alloggio e legarlo ad un utente), le user stories riguardanti la creazione di un tour vera e propria(creazione tour, ricerca delle mete, scelta dell'alloggio per una meta, prenotazione tour). Infine, per rendere l'applicazione utilizzabile dagli utenti, è stato stabilito
+
+Per soddisfare lo sprint goal, abbiamo notato che le user stories si ramificavano in tre categorie principali:
+1. **Autenticazione**: comprende le user stories di registrazione, login e logout
+2. **Sviluppo pagina del profilo**: comprende le user stories di visualizzazione profilo, pubblicazione alloggio e lista mete in cui si è host
+3. **Creazione tour**: comprende le user stories di creazione tour, ricerca delle mete, scelta dell'alloggio per una meta, prenotazione tour e tour consigliato
+
+Nonostante non si adatti perfettamente all'obiettivo del goal, la user story "tour consigliato" è stata inserita per arrivare alla quota di team velocity decisa. Abbiamo scelto questa user story invece di altre con gli stessi story points in quanto è inerente al resto delle user stories scelte per lo sprint(in particolare a quelle riguardanti la creazione del tour), riducendone così lo sforzo implementativo.
+Le varie user stories sono poi state divise in task. Abbiamo deciso di adottare un formato unificato per le varie user stories, ove possibile.
+In questo meeting abbiamo preso varie decisioni, tra cui l'implementazione della UI in bootstrap,e la gestione del front-end attraverso un server node diverso da quello di back-end. Questo comporta poi due diverse istanze di heroku per fare deploy dell'applicazione intera.
+
+        
 
 ### Test cases
 Nel seguente spreadsheet sono presenti tutti i test cases effettuati per verificare il funzionamento previsto dal backend: [test cases](https://docs.google.com/spreadsheets/d/13qqJC-oTpCPlzXFDo7bAp2kF0t6_qYxO3q6EH6gcWQs/edit?usp=sharing)
 
 ### Sprint review
-
+Durante la retrospective dello sprint sono venute alla luce alcune difficoltà incontrate. 
+In particolare, vista la mole di lavoro nel poco tempo mancante alla release, abbiamo deciso per la prima versione di semplificare la pagina di creazione tour. In particolare, la scelta dell'alloggio sarà forzata appena scelta una meta, e non anche dopo aver inserito multiple mete consecutivamente. Anche l'idea di implementare le mappe da google maps è stata accantonata in questo sprint.
+Durante la demo, è venuta fuori come questione anche quella di aggiungere più bootstrap nella UI, ancora troppo minimal.
+Oltre a questi punti, abbiamo ritenuto soddisfacente il quantitativo di story points risolti, molto prossimo a quello stabilito.
 
 ### Product backlog refinement
-Nei meeting giornalieri che abbiamo tenuto, ci siamo accorti di aver tralasciato alcune user stories nel primo product backlog, o di averne descritte alcune in maniera poco precisa.
+Oltre alle sistemazioni attuate durante lo sprint planning, non abbiamo ritenuto di dover fare altre variazioni al product backlog
 
 ### Sprint retrospective
+Durante il meeting conclusivo dello sprint il team ha discusso punti di forza e criticità mostratesi durante questi 14 giorni. In particolare, siamo giunti alla conclusione che abbiamo avuto una buona precisione per quanto riguarda la stima dell’effort necessaria per svolgere ogni task. Possiamo dire questo perché siamo riusciti a completare la quasi totalità dei task previsti nei tempi previsti.
+Dall'altra parte, le principali difficoltà hanno riguardato il design delle API, in cui a volte(specialmente dove front-end e back-end di una story venivano svolti da persone diverse) esse non ritornavano tutti i dati necessari al front-end, oppure quest'ultimo ne richiedeva troppi. Questi disguidi sono stati risolti tutti nei meeting giornalieri,tuttavia solo una volta che si era perso del tempo per risolvere questi problemi. Per il prossimo sprint, abbiamo deciso di concordare in anticipo gli elementi tornati tramite API.
