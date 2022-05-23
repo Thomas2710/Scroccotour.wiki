@@ -36,16 +36,10 @@ https://docs.google.com/document/d/1nszHSoBXbSu4M1YmBur4U6yMPGcNlj2VhXSz8A38gc8/
 La definizione di done adottata dal nostro team comprende che il codice di un task rispetti i seguenti criteri:
 * è stato commentato
 * ha superato il testing
-* visionato da due membri del gruppo
+* peer reviewed da almeno due membri del gruppo
 * approvato dal product owner
 * inviato nel suo ramo specifico di github
 * viene fatto il merge con il main
-
-
- Accettazione del Product Owner
-
-
-Il team ha deciso di considerare una user story come Done quando le sue funzionalità sono completamente funzionanti, sono state testate e sono state integrate all’interno del relativo scopo. Ad esempio, la user story legata alla registrazione di un nuovo utente è stata considerata "Done" quando è stata caricata la versione funzionante del backend e del frontend  di questa feature sui rispettivi branch.
 
 ## Sprint #1
 
