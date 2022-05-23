@@ -42,6 +42,8 @@ Il goal dello sprint è quello di avere un prodotto le cui funzioni di autentica
 
 ### Sprint planning
 [sprint backlog](https://docs.google.com/spreadsheets/d/1pUMC-l5k7toYtjG52I4lgcDVXaf8va_WOqh5D3mSuxU/edit?usp=sharing)
+
+
 Durante lo sprint planning, sono state decise le user story da implementare per la realizzazione dello sprint goal. 
 Durante la discussione, sono emerse ulteriori user stories necessarie per sviluppare l'applicazione, come la visualizzazione del profilo e la visualizzazione delle mete di cui si è host. Di conseguenza, dopo aver ottenuto l'approvazione del product owner, sono state aggiunte al product backlog.
 
