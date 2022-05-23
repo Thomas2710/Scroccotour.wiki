@@ -33,14 +33,15 @@ Per quanto riguarda la repository di front-end, abbiamo deciso di tenere solo il
 https://docs.google.com/document/d/1nszHSoBXbSu4M1YmBur4U6yMPGcNlj2VhXSz8A38gc8/edit?usp=sharing
 
 ### Definizione di “Done”
-Nello sviluppo software, un esempio di DoD per una user story o funzionalità può corrispondere ad una sorta di checklist:
+La definizione di done adottata dal nostro team comprende che il codice di un task rispetti i seguenti criteri:
+* è stato commentato
+* ha superato il testing
+* visionato da due membri del gruppo
+* approvato dal product owner
+* inviato nel suo ramo specifico di github
+* viene fatto il merge con il main
 
- Test superato (corredato dalle specifiche)
- Codice rivisto
- Criteri di accettazione soddisfatti (segue dettaglio)
- Test Funzionale superato
- Requisiti non-funzionali soddisfatti (segue dettaglio)
- Test di regressione OK
+
  Accettazione del Product Owner
 
 
