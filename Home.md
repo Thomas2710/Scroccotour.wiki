@@ -1,4 +1,6 @@
 ## Informazioni generali
+### Team members
+
 Federico Giarrè, 209084, github: Jiarre  
 
 
@@ -19,7 +21,7 @@ Apiary.io: https://scroccotourbakcend.docs.apiary.io/#
 
 
 
-##Struttura del progetto 
+## Struttura del progetto 
 Entrambe le repository contengono i file di node per avviare correttamente il programma, e una cartella src all’interno della quale sono presenti i file del programma stesso. 
 Per la repository di front-end, la cartella src contiene il router generale index.js, e una cartella public contenente le pagine html e gli script javascript da servire.
 Per quanto riguarda la repository di back-end, all’interno della cartella src oltre al router index.js, sono presenti due ulteriori cartelle models e routes,la prima utilizzata per contenere i file che definiscono i modelli di documento di MongoDB, la seconda usata per i file che si occupano di servire  le API REST, divise tra i file per funzionalità.
