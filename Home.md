@@ -30,7 +30,7 @@ Come strategia di branching, nel back-end, abbiamo deciso di creare un branch pe
 Per quanto riguarda la repository di front-end, abbiamo deciso di tenere solo il branch main in quanto le pagine da servire non sarebbero state modificate da tanti membri diversi. Inoltre adottare una strategia “un branch per user story” avrebbe generato tanti branch la cui funzione era modificare un singolo file HTML. In questo modo abbiamo potuto avere uno sviluppo più semplice e lineare che ci ha permesso di concentrarci maggiormente sul backend. Nel secondo sprint abbiamo deciso di adottare una strategia di branching simile al backend in quanto è prevista l’interazione di più sviluppatori sullo stesso file. 
 
 ### Product backlog
-https://docs.google.com/document/d/1nszHSoBXbSu4M1YmBur4U6yMPGcNlj2VhXSz8A38gc8/edit?usp=sharing
+https://docs.google.com/document/d/1gxDxE8sbq9EViZHV6aHkZDVM46iSRAoTxiemD33eE5Q/edit?usp=sharing
 
 ### Definizione di “Done”
 La definizione di done adottata dal nostro team comprende che il codice di un task rispetti i seguenti criteri:
