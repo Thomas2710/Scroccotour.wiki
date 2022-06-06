@@ -88,11 +88,28 @@ Dall'altra parte, le principali difficoltà hanno riguardato il design delle API
 ## Sprint #2
 
 ### Goal
+Come goal di questo sprint è stato deciso di completare le user stories mancanti dal product backlog del release plan. Essendo a fine sprint programmata una release, l'applicazione deve avere tutte le funzionalità decise a inizio release plan.
 
 
 ### Sprint planning
 [sprint backlog](https://docs.google.com/spreadsheets/d/1pUMC-l5k7toYtjG52I4lgcDVXaf8va_WOqh5D3mSuxU/edit?usp=sharing)
 
+Come da goal, le user stories che abbiamo deciso di implementare sono tutte le user stories rimanenti nel product backlog. Quest'ultimo era infatti pensato per essere la giusta mole di lavoro per una release. Di conseguenza, le user stories che abbiamo deciso di implementare sono:
+1. Modifica Tour
+2. Copia Tour
+3. Ricerca Tour
+4. Recensione dei guest
+5. Recensione degli host
+6. Lista Tour
+7. Dettaglio Tour
+8. Aggiungi Tour ai preferiti
+9. Salva un Tour in creazione come bozza
+10. Lista prenotazioni ricevute
+
+A queste si aggiunge il task delle notifiche che non siamo riusciti a completare durante il primo sprint. Le notifiche sono state pensate per essere delle email. 
+Essendoci trovati a nostro agio con il formato dei task usato nel primo sprint, anche in questo sprint il pattern di divisione delle user stories in task è rimasto lo stesso.
+Discutendo dell'applicazione da avere per la release, abbiamo pensato non fosse accettabile avere una release in cui gli host non potessero rifiutare le prenotazioni degli utenti. Questa mancanza rende anche superfluo l'uso delle recensioni per i guest, il cui scopo è appunto dare la possibilità ad un host di valutare se accettare o meno un guest nella propria casa.
+Dunque, è stato aggiunta la user story "Rifiutare una richiesta di prenotazione". 
 
         
 
@@ -100,6 +117,7 @@ Dall'altra parte, le principali difficoltà hanno riguardato il design delle API
 [test cases](https://docs.google.com/spreadsheets/d/13qqJC-oTpCPlzXFDo7bAp2kF0t6_qYxO3q6EH6gcWQs/edit?usp=sharing)
 
 ### Sprint review
+
 
 ### Product backlog refinement
 
