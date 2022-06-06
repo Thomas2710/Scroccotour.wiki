@@ -82,3 +82,25 @@ Le uniche modifiche effettuate, ovvero l'aggiunta di alcune user stories descrit
 ### Sprint retrospective
 Durante il meeting conclusivo dello sprint il team ha discusso punti di forza e criticità mostratesi durante questi 14 giorni. In particolare, siamo giunti alla conclusione che abbiamo avuto una buona precisione per quanto riguarda la stima dell’effort necessaria per svolgere ogni task. Possiamo dire questo perché siamo riusciti a completare la quasi totalità dei task previsti nei tempi previsti.
 Dall'altra parte, le principali difficoltà hanno riguardato il design delle API, in cui a volte(specialmente dove front-end e back-end di una story venivano svolti da persone diverse) i dati forniti e i dati richiesti differivano. Questi disguidi sono stati risolti tutti nei meeting giornalieri,tuttavia solo una volta che si era perso del tempo per risolvere questi problemi. Per il prossimo sprint, abbiamo deciso di concordare in anticipo gli elementi tornati tramite API. Nel prossimo sprint, è stato deciso di implementare la pagina di creazione tour in modo che forzi la scelta dell'alloggio per ogni meta, per risolvere un problema discusso nello sprint review.
+
+
+
+### Goal
+
+
+### Sprint planning
+[sprint backlog](https://docs.google.com/spreadsheets/d/1pUMC-l5k7toYtjG52I4lgcDVXaf8va_WOqh5D3mSuxU/edit?usp=sharing)
+
+
+        
+
+### Test cases
+[test cases](https://docs.google.com/spreadsheets/d/13qqJC-oTpCPlzXFDo7bAp2kF0t6_qYxO3q6EH6gcWQs/edit?usp=sharing)
+
+### Sprint review
+
+### Product backlog refinement
+
+
+### Sprint retrospective
+
