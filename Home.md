@@ -71,7 +71,7 @@ In questo meeting abbiamo preso varie decisioni, tra cui l'implementazione della
 Nel seguente spreadsheet sono presenti tutti i test cases effettuati per verificare il funzionamento previsto dal backend: [test cases](https://docs.google.com/spreadsheets/d/13qqJC-oTpCPlzXFDo7bAp2kF0t6_qYxO3q6EH6gcWQs/edit?usp=sharing)
 
 ### Sprint review
-Durante la retrospective dello sprint sono venute alla luce alcune difficoltà incontrate. 
+Durante la review dello sprint sono venute alla luce alcune difficoltà incontrate. 
 Alcuni task non sono stati portati a termine, in particolare l'implementazione di un sistema di notifiche che informi gli host di prenotazioni avvenute. Inoltre l'idea di implementare le mappe da google maps è stata accantonata durante questo meeting. La pagina di creazione tour non si comporta come desiderato, lasciando problemi nella prenotazione relativi alle date delle varie tappe.
 Nel visionare la demo, è venuta fuori come questione anche quella di aggiungere più bootstrap nella UI, ancora troppo minimalista.
 Oltre a questi punti, abbiamo ritenuto soddisfacente il quantitativo di story points risolti, molto prossimo a quello stabilito.
@@ -80,7 +80,7 @@ Oltre a questi punti, abbiamo ritenuto soddisfacente il quantitativo di story po
 Le uniche modifiche effettuate, ovvero l'aggiunta di alcune user stories descritte in precedenza, sono state decise durante il meeting di sprint planning. Al di fuori di questo non sono stati effettuati cambiamenti e per questo, da quel momento, il product backlog non ha subito cambiamenti. Riteniamo inoltre che le attuali user stories previste siano complete e permettano di sviluppare per intero Scroccotour per come è stato concepito fino alla prima release.
 
 ### Sprint retrospective
-Durante il meeting conclusivo dello sprint il team ha discusso punti di forza e criticità mostratesi durante questi 14 giorni. In particolare, siamo giunti alla conclusione che abbiamo avuto una buona precisione per quanto riguarda la stima dell’effort necessaria per svolgere ogni task. Possiamo dire questo perché siamo riusciti a completare la quasi totalità dei task previsti nei tempi previsti.
+Durante il meeting conclusivo dello sprint il team ha discusso punti di forza e criticità mostratisi durante questi 14 giorni. In particolare, siamo giunti alla conclusione che abbiamo avuto una buona precisione per quanto riguarda la stima dell’effort necessaria per svolgere ogni task. Possiamo dire questo perché siamo riusciti a completare la quasi totalità dei task previsti nei tempi previsti.
 Dall'altra parte, le principali difficoltà hanno riguardato il design delle API, in cui a volte(specialmente dove front-end e back-end di una story venivano svolti da persone diverse) i dati forniti e i dati richiesti differivano. Questi disguidi sono stati risolti tutti nei meeting giornalieri,tuttavia solo una volta che si era perso del tempo per risolvere questi problemi. Per il prossimo sprint, abbiamo deciso di concordare in anticipo gli elementi tornati tramite API. Nel prossimo sprint, è stato deciso di implementare la pagina di creazione tour in modo che forzi la scelta dell'alloggio per ogni meta, per risolvere un problema discusso nello sprint review.
 
 
@@ -117,10 +117,12 @@ Dunque, è stato aggiunta la user story "Rifiutare una richiesta di prenotazione
 [test cases](https://docs.google.com/spreadsheets/d/13qqJC-oTpCPlzXFDo7bAp2kF0t6_qYxO3q6EH6gcWQs/edit?usp=sharing)
 
 ### Sprint review
-
+Nella fase iniziale dello sprint, ci siamo imbattuti in qualche problema nell'implementazione delle notifiche via email. In particolare, il metodo che intendevamo usare è stato deprecato da Google appena una settimana fa. Altri metodi più complessi sono stati accantonati per questo sprint, già molto gravoso come carico di lavoro. Su questo punto infatti, non siamo riusciti a completare tutte le user stories, lasciando incompleta la possibilità di rifiutare una prenotazione. Ad eccezione di queste due cose, ci riteniamo molto soddisfatti del lavoro svolto nel poco tempo a disposizione.
+Ci sono inoltre stati alcuni problemi con i testing automatici tramite jest. Nel caso di API che andavano a modificare il database, non abbiamo creato delle funzioni per automatizzarne il testing in quanto non si potevano ripetere due volte, considerando che l'inserimento andava a modificare lo stato del database.
 
 ### Product backlog refinement
-
+Avendo implementato tutte le funzionalità principali dell'applicazione, per i prossimi step abbiamo pensato si potessero rendere più utilizzabili alcune funzionalità. Ad esempio, è possibile migliorare la creazione Tour permettendo maggiore flessibilità nella scelta degli alloggi per le mete, senza forzare la scelta ad ogni passo. Anche l'aggiunta di una mappa che calcoli il percorso tra le varie destinazioni è fortemente suggerita al fine di rendere la user experience migliore possibile. Anche le pagine che visualizzano tour, come "TopTour" e "I miei Tour", possono essere migliorate ponendo dei filtri di ricerca per i tour che si vuole visualizzare.
+Per il prossimo sprint, da valutare ovviamente nello sprint planning, ci potrebbe anche essere la possibilità di migliorare la UI implementandola con dei framework come React.js o Vue.js. A questo proposito, avere già impostato il front-end in un server node aiuta sicuramente a diminuire il carico di lavoro.
 
 ### Sprint retrospective
-
+Essendo l'ultimo sprint prima della release, il carico di lavoro è stato molto importante. Il fatto di aver stimato male inizialmente alcuni task ci ha fatto arrivare a questo sprint con molti più story points dello scorso, non permettendo quindi il completamento di tutti i task. Nonostante alcuni di essi si siano rivelati più ardui del previsto, l'applicazione che siamo arrivati a sviluppare è comunque più che funzionante e disponibile ad una prima release. Come spiegato nel product backlog refinement, è ancora molto grezza e molte cose sono ancora da perfezionare, tuttavia siamo soddisfatti del lavoro fatto e del risultato ottenuto. Come paragone al precedente sprint, riteniamo che la comunicazione sia di gran lunga migliorata, soprattutto nelle riunioni molto più chiare e concise che portavano dritto al cuore dei problemi. Grazie a questo, gli sprechi di tempo sono stati di gran lunga ridotti. Per i prossimi sprint, [suggerimenti per i prossimi sprint, come comportarsi]
