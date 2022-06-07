@@ -131,4 +131,6 @@ Essendo l'ultimo sprint prima della release, il carico di lavoro è stato molto 
 
 ### Diagramma infrastrutturale, CI/CD e stack tecnologico utilizzato
 
+
 ### Conclusioni
+
