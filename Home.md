@@ -132,6 +132,7 @@ Essendo l'ultimo sprint prima della release, il carico di lavoro è stato molto 
 ### Diagramma infrastrutturale, CI/CD e stack tecnologico utilizzato
 ![Alt text](https://github.com/thomas2710/Scroccotour/blob/main/IS2.png?raw=true "Diagramme infrastrutturale")
 Come stack tecnologico abbiamo utilizzato: per il backend Javascript, Node.js, Express.js, Mongoose, CORS e jsonwebtoken; per il database abbiamo utilizzato MongoDB, hostato attraverso MongoDB Atlas; per il frontend Javascript, HTML5, Bootstrap v5 e jQuery.
+Per quanto riguarda CI / CD abbiamo deciso di integrare il deployment automatico del backend tramite Github Actions, le quali, tramite il file di configurazione che abbiamo scritto, vanno ad effettuare i test e, in caso di successo, effettuano il deploy del backend su Heroku. Qualora i test dovessero fallire, rimarrà attiva la versione precedente. 
 
 ### Conclusioni
 
