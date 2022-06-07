@@ -126,3 +126,9 @@ Per il prossimo sprint, da valutare ovviamente nello sprint planning, ci potrebb
 
 ### Sprint retrospective
 Essendo l'ultimo sprint prima della release, il carico di lavoro è stato molto importante. Il fatto di aver stimato male inizialmente alcuni task ci ha fatto arrivare a questo sprint con molti più story points dello scorso, non permettendo quindi il completamento di tutti i task. Nonostante alcuni di essi si siano rivelati più ardui del previsto, l'applicazione che siamo arrivati a sviluppare è comunque più che funzionante e disponibile ad una prima release. Come spiegato nel product backlog refinement, è ancora molto grezza e molte cose sono ancora da perfezionare, tuttavia siamo soddisfatti del lavoro fatto e del risultato ottenuto. Come paragone al precedente sprint, riteniamo che la comunicazione sia di gran lunga migliorata, soprattutto nelle riunioni molto più chiare e concise che portavano dritto al cuore dei problemi. Grazie a questo, gli sprechi di tempo sono stati di gran lunga ridotti. Per i prossimi sprint, rimane ancora da aggiustare il tiro per quanto riguarda la team capacity.
+
+## Sezione finale
+
+### Diagramma infrastrutturale, CI/CD e stack tecnologico utilizzato
+
+### Conclusioni
