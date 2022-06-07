@@ -19,7 +19,9 @@ Github repository(front-end): https://github.com/Thomas2710/Scroccotour_frontend
 
 Apiary.io: https://scroccotourbakcend.docs.apiary.io/# 
 
+Deployment Heroku backend: https://scroccotour-backend.herokuapp.com/
 
+Deployment Heroku frontend: https://scroccotour-frontend.herokuapp.com/
 
 ## Struttura del progetto 
 Entrambe le repository contengono i file di node per avviare correttamente il programma, e una cartella src all’interno della quale sono presenti i file del programma stesso. 
@@ -136,3 +138,4 @@ Per quanto riguarda CI / CD abbiamo deciso di integrare il deployment automatico
 
 ### Conclusioni
 
+Durante questi due sprint il team di sviluppo è riuscito a implementare e fare deploy di una release stabile del progetto ScroccoTour. Nonostante ci siano stati parecchi problemi sia a livello tecnico che di design nel corso dei due sprint, questi ultimi sono stati risolti grazie alla comunicazione e alla collaborazione all'interno del team. Ogni membro infatti ha saputo dare un aiuto ai collaboratori, sia a livello più tecnico che anche solo nel dare un punto di vista aggiuntivo per affrontare un problema riscontrato. Alla fine dei due sprint la release rilasciata è comparabile quasi completamente alla versione inizialmente immaginata del progetto, quindi siamo molto contenti della gestione del lavoro e delle tempistiche. Riguardo alle tempistiche, troviamo che la nostra stima sia stata abbastanza corretta. In conclusione, il team è generalmente molto contento del lavoro svolto in questi due sprint e userà le conoscenze acquisite (sia in termini di competenze tecniche che come metodologie agile) per portare avanti il lavoro nei prossimi sprint.
